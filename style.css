@@ -54,6 +54,12 @@ input[type="password"] {
     font-size: 18px;
 }
 
+input[type="text"]:-webkit-autofill,
+input[type="password"]:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px white inset;
+    -webkit-text-fill-color: #000;
+}
+
 button[type="submit"] {
     width: 100%;
     padding: 12px;
